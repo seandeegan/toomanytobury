@@ -168,6 +168,21 @@ video{-webkit-touch-callout:none}
 .fact h2,.dead h2{font-size:clamp(46px,5.2vw,84px)}
 .fact p,.dead p{margin-top:18px;font-size:20px}
 
+.gore{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px clamp(28px,5vw,96px);align-items:center;padding:0 var(--gut) clamp(56px,7vw,110px)}
+.gore video{width:100%;height:auto;max-height:92svh;object-fit:cover;object-position:50% 0}
+.gore h2{font-size:clamp(50px,6.4vw,112px)}
+.gore p{margin-top:18px;font-size:20px}
+.gore ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;font-size:18px}
+.gore li{padding-left:18px;border-left:4px solid #c0140f}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:24px 6vw;padding:clamp(56px,7vw,110px) var(--gut)}
+.faq h2{font-size:clamp(46px,5.2vw,84px)}
+.faq details{border-top:2px solid #e9e0cc33}.faq details:last-child{border-bottom:2px solid #e9e0cc33}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font:400 40px/1 var(--title)}.faq [open] summary::after{content:"–"}
+.faq h3{font-size:clamp(26px,2.4vw,38px)}
+.faq p{max-width:68ch;margin:0 0 16px;font-size:18px}
+
 .dead,.end{position:relative;min-height:min(100svh,56.25vw);display:grid;align-items:center;overflow:hidden}
 .dead>img,.end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dead::before,.end::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(var(--black),#0d0a0900 22% 80%,var(--black))}
@@ -227,6 +242,8 @@ footer a{display:inline-block;padding:6px 0;color:var(--bone)}
   .room{aspect-ratio:4/5}
   .fact,.fact.flip{grid-template-columns:minmax(0,1fr);gap:20px;padding:0}
   .flip img{order:0}.fact div{padding:0 var(--gut)}
+  .gore,.faq{grid-template-columns:minmax(0,1fr)}
+  .gore{padding-left:0;padding-right:0}.gore>div{padding:0 var(--gut)}.gore video{max-height:none}
   .dead{min-height:0;display:block}
   .dead>img{position:static;height:auto;aspect-ratio:1}
   .dead::before{background:linear-gradient(var(--black),#0d0a0900 18%)}

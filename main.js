@@ -136,6 +136,11 @@ new IntersectionObserver(([e]) => {
   if (e.isIntersecting && !calm) { v.src ||= innerWidth * devicePixelRatio > 1400 && innerWidth > 900 ? "video/bodycam-1080.mp4" : "video/bodycam.mp4"; v.play().catch(() => {}); } else v.pause();
 }, { threshold: .25 }).observe($("cam"));
 
+new IntersectionObserver(([e]) => {
+  const v = $("inside");
+  if (e.isIntersecting && !calm) { v.src ||= "video/anatomy.mp4"; v.play().catch(() => {}); } else v.pause();
+}, { threshold: .25 }).observe($("inside"));
+
 /* Co-op: one officer lights up for each player. Where they stand in the picture is in percent. */
 const crew = [
   { x: 14.7, y: 14.5 }, { x: 40, y: 19.3 }, { x: 60.6, y: 15 }, { x: 78.4, y: 20.5 },
