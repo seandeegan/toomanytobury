@@ -105,6 +105,28 @@ video{-webkit-touch-callout:none}
 #crew{margin-top:16px;min-height:3em}
 
 /* The gym wall of the shelter: navy pads under an orange stripe. */
+/* The sign-up sheet of the squad. The last line is for the visitor. */
+.signup{padding:clamp(20px,3vw,48px) var(--gut) clamp(64px,8vw,130px)}
+.sheet{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 6vw;align-items:center;max-width:1500px;margin:auto;padding:clamp(48px,5vw,84px) clamp(44px,6vw,110px);color:var(--ink)}
+.sheet::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/plate-sheet.webp) center/100% 100% no-repeat;transform:rotate(-.6deg)}
+.sheet h2{font-size:clamp(50px,6.6vw,116px)}
+.sheet h2+p{margin-top:18px;font-size:20px}
+.roster{position:relative;font:400 32px/1.2 "Patrick Hand",cursive}
+.roster ol{padding:0;list-style:none}
+.roster li,.roster input{border-bottom:2px solid #241a1255;padding:7px 4px 3px}
+.roster .gone{color:#241a12b0;background:linear-gradient(#a1120d,#a1120d) 0 58%/104px 4px no-repeat}
+.roster label{display:block;margin-top:14px;font:700 17px/1.2 DINish,Arial,sans-serif}
+.roster input{display:block;width:100%;height:54px;border-width:0 0 3px;border-color:var(--ink);border-radius:0;background:#fff6;color:#152a63;font:inherit}
+.roster input::placeholder{color:#241a1299}
+.roster input:focus-visible{outline:3px solid #7a4a00;outline-offset:2px}
+.roster input[aria-invalid=true]{border-color:#a1120d}
+#heard{font:700 17px/1.35 DINish,Arial,sans-serif;color:#a1120d}
+#heard:not(:empty){margin-top:10px}#heard.good{color:var(--ink)}
+.roster .btn{width:100%;margin-top:16px;padding-right:76px}.roster .btn[disabled]{filter:saturate(.35);cursor:default}
+#small{margin-top:14px;font:400 15px/1.45 DINish,Arial,sans-serif;max-width:none}
+.listed{position:absolute;right:0;top:34px;padding:12px 22px 10px;border:5px solid #a1120d;color:#a1120d;font:400 clamp(30px,3.4vw,60px)/1 var(--title);white-space:nowrap;transform:rotate(8deg);animation:hit2 .22s ease-in}
+@keyframes hit2{from{transform:rotate(8deg) scale(2.2);opacity:0}}
+
 .check{background:linear-gradient(var(--stripe) 0 12px,#e9e0cc 12px 18px,transparent 18px),repeating-linear-gradient(90deg,#0000 0 calc(12.5vw - 2px),#171b2e 0 12.5vw),var(--gym);padding:clamp(64px,7vw,110px) var(--gut)}
 .check .wrap{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr 1fr;gap:26px clamp(32px,6vw,96px)}
 .ask{align-self:end}.ask h2{font-size:clamp(56px,8vw,128px)}.how{margin-top:20px;font-size:20px}
@@ -242,7 +264,9 @@ footer a{display:inline-block;padding:6px 0;color:var(--bone)}
   .room{aspect-ratio:4/5}
   .fact,.fact.flip{grid-template-columns:minmax(0,1fr);gap:20px;padding:0}
   .flip img{order:0}.fact div{padding:0 var(--gut)}
-  .gore,.faq{grid-template-columns:minmax(0,1fr)}
+  .gore,.faq,.sheet{grid-template-columns:minmax(0,1fr)}
+  .intro .bone:not([hidden])~.soon{display:none}
+  .signup{padding-inline:6px}.sheet{padding:44px 30px 46px}
   .gore{padding-left:0;padding-right:0}.gore>div{padding:0 var(--gut)}.gore video{max-height:none}
   .dead{min-height:0;display:block}
   .dead>img{position:static;height:auto;aspect-ratio:1}

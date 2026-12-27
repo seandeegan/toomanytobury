@@ -278,4 +278,39 @@ const rooms = $("rooms"), day = $("day");
 rooms.innerHTML = [["hospital-0", "The hospital waiting room"], ["hospital-1", "The staff kitchen of the hospital"], ["school-0", "The gym of the high school"], ["school-1", "The school cafeteria"]]
   .map(([f, n]) => `<div class="room"><img src="img/day-${f}-1.webp" width="810" height="1440" loading="lazy" alt="${n} on day 1"><img src="img/day-${f}-14.webp" width="810" height="1440" loading="lazy" alt="The same room on day 14"></div>`).join("");
 day.addEventListener("input", () => rooms.style.setProperty("--x", `${day.value}%`));
+
+/* The playtest list. Kit keeps the addresses. links.js has the number of its form, which is no secret. */
+if (links.playtest) {
+  const form = $("join"), mail = $("mail"), heard = $("heard"), send = form.querySelector("button");
+  form.action = `https://app.kit.com/forms/${links.playtest}/subscriptions`;
+  const say = (words, good) => {
+    heard.textContent = words;
+    heard.classList.toggle("good", !!good);
+    mail.setAttribute("aria-invalid", !good && !!words);
+  };
+  mail.addEventListener("input", () => say(""));
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (send.disabled) return;
+    if (!mail.value.trim() || !mail.checkValidity()) {
+      say(mail.value.trim() ? "That doesn’t look like an email address." : "Write your email on the line first.");
+      return mail.focus();
+    }
+    send.disabled = true;
+    say("Sending…", true);
+    try {
+      const answer = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+      const told = await answer.json();
+      // Kit wants to see first that this is no robot, and shows its own page for that.
+      if (told.status === "quarantined" && told.url) return void (location.href = told.url);
+      if (!answer.ok || told.status !== "success") throw new Error(told.status);
+      $("listed").hidden = false;
+      mail.readOnly = send.hidden = true;
+      say("Almost done. Click the button in the email we just sent you, and you’re on the list.", true);
+    } catch {
+      send.disabled = false;
+      say("That didn’t go through. Try again in a minute.");
+    }
+  });
+}
 }
