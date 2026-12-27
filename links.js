@@ -7,5 +7,5 @@ window.LINKS = {
   steam: "",   // e.g. https://store.steampowered.com/app/1234567/Too_Many_To_Bury/
   discord: "https://discord.gg/2many2bury",
   youtube: "https://www.youtube.com/@TooManyToBury",
-  email: "",   // the contact line above the copyright shows once this is filled in
+  email: "sean@toomanytobury.com",
 };
