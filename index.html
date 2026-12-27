@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Too Many To Bury</title>
-<meta name="claude:search" content="Website of the video game Too Many To Bury, a first-person physics based SWAT zombie shooter for PC. It has co-op for up to 4 players. Visitors watch gameplay and body cam footage, play a short bite check, open places on a city map, compare day 1 with day 14 and find the Steam and Discord buttons. Dark, cinematic, with red paint and a paper map.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Lead a SWAT team in a physics based first-person shooter about a city losing to a new infection. Search buildings, check survivors for bites and decide who gets out. Play alone or in co-op with up to 4 players. Coming to PC.">
 <meta name="theme-color" content="#0d0a09">
@@ -42,8 +41,9 @@
     <a href="#map">The city</a>
     <a href="#days">Day 1 to 14</a>
   </nav>
-  <a class="icon" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span class="sr">Join the Discord</span></a>
-  <a class="btn small" data-link="steam"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist</span></a>
+  <a class="btn small" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Discord</span></a>
+  <a class="icon" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span class="sr">Join the Discord</span></a>
+  <a class="btn small" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist</span></a>
 </header>
 
 <main>
@@ -68,8 +68,10 @@
         <p>Lead one SWAT team through a city that is losing to a new infection, alone or with friends. A first-person physics-based shooter, coming to PC.</p>
       </div>
       <div class="cta">
-        <a class="btn" data-link="steam"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
-        <a class="btn dark" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+        <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+        <p class="soon" data-when="no-steam"><svg aria-hidden="true"><use href="#steam"/></svg><span>Coming to Steam</span></p>
+        <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
+        <a class="btn dark" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
       </div>
     </div>
   </div>
@@ -128,7 +130,10 @@
       </div>
       <div class="cta" id="after" hidden>
         <button class="btn bone" type="button" id="next">Next in line</button>
-        <a class="btn" data-link="steam" id="wish" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
+        <div id="wish" hidden>
+          <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+          <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
+        </div>
       </div>
     </div>
   </div>
@@ -181,11 +186,13 @@
 <section class="end">
   <img src="img/searchlight-2560.webp" srcset="img/searchlight-1280.webp 1280w, img/searchlight-2560.webp 2560w" sizes="(max-width: 900px) 178vw, 100vw" width="2560" height="1440" loading="lazy" alt="A street at night in the rain, with a searchlight on a crowd of infected">
   <div>
-    <h2>Coming to PC</h2>
-    <p>A wishlist tells you the day it’s out. On the Discord you can follow the work and say what you’d change.</p>
+    <h2>Coming to Steam</h2>
+    <p data-when="no-steam">Join the Discord to follow the work, say what you’d change and hear first when the Steam page opens.</p>
+    <p data-when="steam" hidden>A wishlist tells you the day it’s out. On the Discord you can follow the work and say what you’d change.</p>
     <div class="cta">
-      <a class="btn" data-link="steam"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
-      <a class="btn dark" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+      <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+      <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
+      <a class="btn dark" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
     </div>
   </div>
 </section>

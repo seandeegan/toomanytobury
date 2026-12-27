@@ -4,7 +4,9 @@ const $ = id => document.getElementById(id);
 const all = q => [...document.querySelectorAll(q)];
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* Steam and Discord: the addresses come from links.js. */
+/* Steam and Discord: the addresses come from links.js. Until Steam has one, the Discord is the main button. */
+const links = window.LINKS || {};
+for (const e of all("[data-when]")) e.hidden = (e.dataset.when === "steam") !== Boolean(links.steam);
 const soon = {
   steam: "The Steam page isn’t up yet. It will open right here.",
   discord: "The Discord isn’t open yet. It will open right here.",
@@ -17,8 +19,9 @@ const tell = text => {
   hush = setTimeout(() => $("toast").classList.remove("on"), 3200);
 };
 for (const a of all("[data-link]")) {
-  const kind = a.dataset.link, url = (window.LINKS || {})[kind];
-  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; continue; }
+  const kind = a.dataset.link, url = links[kind];
+  /* On a phone it opens in the same tab: the browsers inside other apps often block new ones. */
+  if (url) { a.href = url; a.rel = "noopener"; if (matchMedia("(hover: hover)").matches) a.target = "_blank"; continue; }
   a.setAttribute("role", "button");
   a.tabIndex = 0;
   a.addEventListener("click", () => tell(soon[kind]));
