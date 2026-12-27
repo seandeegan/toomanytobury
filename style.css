@@ -34,6 +34,7 @@ a{color:inherit}
 .btn.small svg{width:20px;height:20px}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .soon{display:flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:0 18px;font-weight:700;font-size:18px;color:var(--bone)}
+p+.btn{margin-top:20px}
 #wish{display:contents}
 .soon svg{width:25px;height:25px;fill:currentColor;flex:none}
 
