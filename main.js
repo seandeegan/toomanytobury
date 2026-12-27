@@ -173,6 +173,15 @@ $("go").addEventListener("click", () => {
   $("go").hidden = true; v.controls = true; v.classList.add("on");
   v.play().catch(() => {}); v.focus();
 });
+/* The line about the build steps aside for the end card. In full screen only the video shows, so there it is a caption. */
+const END_CARD = 6.5;
+const stamp = () => {
+  const v = $("clip"), over = v.duration - v.currentTime < END_CARD;
+  $("footage").classList.toggle("off", over);
+  $("stamped").track.mode = document.fullscreenElement === v && !over ? "showing" : "disabled";
+};
+for (const e of ["timeupdate", "seeked", "play"]) $("clip").addEventListener(e, stamp);
+document.addEventListener("fullscreenchange", stamp);
 
 /* Bitten or clean? */
 const people = [
