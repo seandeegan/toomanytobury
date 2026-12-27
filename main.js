@@ -167,7 +167,7 @@ const arrive = new IntersectionObserver(([e]) => {
 }, { threshold: .3 });
 arrive.observe($("lineup"));
 
-/* The gameplay clip. */
+/* The trailer. */
 $("go").addEventListener("click", () => {
   const v = $("clip");
   $("go").hidden = true; v.controls = true; v.classList.add("on");
