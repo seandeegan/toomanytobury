@@ -9,5 +9,5 @@ window.LINKS = {
   discord: "https://discord.gg/2many2bury",
   youtube: "https://www.youtube.com/@TooManyToBury",
   email: "sean@toomanytobury.com",
-  playtest: "",   // the number of the form at Kit. Without it the signup stays hidden.
+  playtest: "10390083",   // the number of the form at Kit that keeps the playtest list, no secret. Empty hides the signup.
 };
