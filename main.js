@@ -167,6 +167,9 @@ const arrive = new IntersectionObserver(([e]) => {
 }, { threshold: .3 });
 arrive.observe($("lineup"));
 
+/* No menu with "Save video as", and no download button in the player. */
+for (const v of all("video, .player")) v.addEventListener("contextmenu", e => e.preventDefault());
+
 /* The trailer. */
 $("go").addEventListener("click", () => {
   const v = $("clip");
