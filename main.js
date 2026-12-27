@@ -7,6 +7,7 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* Steam and Discord: the addresses come from links.js. Until Steam has one, the Discord is the main button. */
 const links = window.LINKS || {};
 for (const e of all("[data-when]")) e.hidden = (e.dataset.when === "steam") !== Boolean(links.steam);
+for (const e of all("[data-need]")) e.hidden = !links[e.dataset.need];
 const soon = {
   steam: "The Steam page isn’t up yet. It will open right here.",
   discord: "The Discord isn’t open yet. It will open right here.",
@@ -20,6 +21,7 @@ const tell = text => {
 };
 for (const a of all("[data-link]")) {
   const kind = a.dataset.link, url = links[kind];
+  if (kind === "email") { a.href = `mailto:${url}`; a.textContent = url; continue; }
   /* On a phone it opens in the same tab: the browsers inside other apps often block new ones. */
   if (url) { a.href = url; a.rel = "noopener"; if (matchMedia("(hover: hover)").matches) a.target = "_blank"; continue; }
   a.setAttribute("role", "button");

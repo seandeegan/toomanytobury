@@ -176,6 +176,8 @@ nav{display:flex;gap:26px}nav a{padding:12px 0;text-decoration:none;color:var(--
 .end p{margin:14px 0 24px;font-size:20px}
 
 footer{padding:36px var(--gut) 60px;display:grid;gap:12px;color:var(--dim);font-size:15px}
+.contact{font-size:18px;color:var(--bone)}
+.contact a{display:inline-block;padding:8px 0}
 .brands{display:flex;flex-wrap:wrap;align-items:center;gap:22px 44px;margin-bottom:14px}
 .brands img{height:54px;width:auto}.brands img:first-child{height:46px}
 footer p{max-width:60em}
@@ -253,5 +255,5 @@ footer a{display:inline-block;padding:6px 0;color:var(--bone)}
   .end::before{background:linear-gradient(90deg,#0d0a09e6 20%,#0d0a0933 75%),linear-gradient(var(--black),#0d0a0900 25% 60%,var(--black))}
   .end>div{padding-block:70px 28px}.end p{max-width:24em}.end .btn{flex:0 1 auto}
 }
-@media(max-width:360px){.home img{height:30px}header .btn{padding-inline:14px}}
+@media(max-width:360px){.home img{height:30px}header .btn{padding-inline:14px}header [data-link=youtube]{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}#ash{display:none}}
