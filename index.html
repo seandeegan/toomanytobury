@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Too Many To Bury</title>
+<title>Too Many To Bury | Upcoming co-op zombie shooter for PC</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Lead a SWAT team in a physics based first-person shooter about a city losing to a new infection. Search buildings, check survivors for bites and decide who gets out. Play alone or in co-op with up to 4 players. Coming to PC.">
+<meta name="description" content="Upcoming indie zombie game for PC. A first-person, physics-based SWAT shooter for one player or co-op with up to 4: search buildings, check survivors for bites and decide who gets out. Coming to Steam.">
 <meta name="theme-color" content="#0d0a09">
 <link rel="canonical" href="https://toomanytobury.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Too Many To Bury">
-<meta property="og:title" content="Too Many To Bury">
-<meta property="og:description" content="They called it a quarantine. They never said what was inside. A first-person physics-based SWAT zombie shooter with co-op for up to 4 players, coming to PC.">
+<meta property="og:title" content="Too Many To Bury | Upcoming co-op zombie shooter">
+<meta property="og:description" content="They called it a quarantine. They never said what was inside. A first-person physics-based SWAT zombie shooter with co-op for up to 4 players, coming to Steam.">
 <meta property="og:url" content="https://toomanytobury.com/">
 <meta property="og:image" content="https://toomanytobury.com/img/share.jpg?3">
 <meta property="og:image:width" content="1200">
@@ -23,6 +23,97 @@
 <link rel="preload" as="image" href="img/hero-bridge.webp" media="(min-aspect-ratio: 4/5)">
 <link rel="preload" as="image" href="img/hero-bridge-tall.webp" media="(max-aspect-ratio: 4/5)">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://toomanytobury.com/#site",
+   "name": "Too Many To Bury",
+   "url": "https://toomanytobury.com/",
+   "about": {
+    "@id": "https://toomanytobury.com/#game"
+   },
+   "publisher": {
+    "@id": "https://toomanytobury.com/#studio"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://toomanytobury.com/#game",
+   "name": "Too Many To Bury",
+   "url": "https://toomanytobury.com/",
+   "description": "Too Many To Bury is an upcoming indie zombie game: a first-person, physics-based shooter about a SWAT team in a city that is losing to a new infection. Players search buildings, check survivors for bites, decide who gets out, and keep their officers alive while the city falls. It can be played alone with a squad the computer plays, or in co-op with up to 4 players.",
+   "image": [
+    "https://toomanytobury.com/img/share.jpg"
+   ],
+   "genre": [
+    "Zombie",
+    "First-person shooter",
+    "Survival",
+    "Co-op"
+   ],
+   "gamePlatform": "PC",
+   "operatingSystem": "Windows",
+   "applicationCategory": "Game",
+   "playMode": [
+    "https://schema.org/SinglePlayer",
+    "https://schema.org/CoOp"
+   ],
+   "numberOfPlayers": {
+    "@type": "QuantitativeValue",
+    "minValue": 1,
+    "maxValue": 4
+   },
+   "creativeWorkStatus": "In development, pre-alpha. Coming to Steam. No release date announced.",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://toomanytobury.com/#studio"
+   },
+   "publisher": {
+    "@id": "https://toomanytobury.com/#studio"
+   },
+   "trailer": {
+    "@id": "https://toomanytobury.com/#video"
+   },
+   "sameAs": [
+    "https://www.youtube.com/@TooManyToBury",
+    "https://discord.gg/2many2bury"
+   ]
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://toomanytobury.com/#video",
+   "name": "Too Many To Bury | Trailer",
+   "description": "Trailer for Too Many To Bury, an upcoming first-person, physics-based zombie shooter for PC. A nurse hides a bite, and a SWAT team has to get everyone out. Pre-alpha build, in-engine footage. Contains blood and gore.",
+   "thumbnailUrl": [
+    "https://toomanytobury.com/img/trailer.webp"
+   ],
+   "uploadDate": "2026-12-27T04:25:05Z",
+   "duration": "PT1M41S",
+   "contentUrl": "https://toomanytobury.com/video/trailer-1080.mp4",
+   "width": 1920,
+   "height": 1080,
+   "creator": {
+    "@id": "https://toomanytobury.com/#studio"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://toomanytobury.com/#studio",
+   "name": "Deegler Studios",
+   "url": "https://toomanytobury.com/",
+   "logo": "https://toomanytobury.com/img/deegler-studios-1000.webp",
+   "email": "sean@toomanytobury.com",
+   "sameAs": [
+    "https://www.youtube.com/@TooManyToBury",
+    "https://discord.gg/2many2bury"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <svg hidden>
@@ -42,9 +133,9 @@
     <a href="#map">The city</a>
     <a href="#days">Day 1 to 14</a>
   </nav>
-  <a class="icon" data-link="youtube" data-need="youtube" hidden><svg aria-hidden="true"><use href="#youtube"/></svg><span class="sr">Watch on YouTube</span></a>
-  <a class="btn small" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Discord</span></a>
-  <a class="icon" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span class="sr">Join the Discord</span></a>
+  <a class="icon" data-link="youtube" href="https://www.youtube.com/@TooManyToBury" data-need="youtube" hidden><svg aria-hidden="true"><use href="#youtube"/></svg><span class="sr">Watch on YouTube</span></a>
+  <a class="btn small" data-link="discord" href="https://discord.gg/2many2bury" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Discord</span></a>
+  <a class="icon" data-link="discord" href="https://discord.gg/2many2bury" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span class="sr">Join the Discord</span></a>
   <a class="btn small" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist</span></a>
 </header>
 
@@ -67,13 +158,13 @@
       <button type="button" id="tilt" aria-label="Tilt your phone to look around" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="7" width="10" height="18" rx="2" transform="rotate(-18 16 16)"/><path d="M5 11a13 13 0 0 0 0 10M27 11a13 13 0 0 1 0 10"/></svg></button>
       <div>
         <p class="coop">Co-op for up to 4 players</p>
-        <p>Lead one SWAT team through a city that is losing to a new infection, alone or with friends. A first-person physics-based shooter, coming to PC.</p>
+        <p>Lead one SWAT team through a city that is losing to a new infection, alone or with friends. A first-person physics-based zombie shooter, coming to PC.</p>
       </div>
       <div class="cta">
-        <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
+        <a class="btn" data-link="discord" href="https://discord.gg/2many2bury" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
         <p class="soon" data-when="no-steam"><svg aria-hidden="true"><use href="#steam"/></svg><span>Coming to Steam</span></p>
         <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
-        <a class="btn dark" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+        <a class="btn dark" data-link="discord" href="https://discord.gg/2many2bury" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
       </div>
     </div>
   </div>
@@ -89,7 +180,7 @@
     <h2>Somebody is hiding a bite</h2>
     <div>
       <p>A nurse at Mercy County General looks at her arm and says nothing. Your team has to get everyone out. Everything you see is filmed in the game. The trailer has sound, and it contains blood and gore. <a href="credits.html">Credits</a></p>
-      <a class="btn" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
+      <a class="btn" data-link="discord" href="https://discord.gg/2many2bury"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
     </div>
   </div>
 </section>
@@ -112,7 +203,7 @@
     <div>
       <div class="count" id="count" role="group" aria-label="Number of players"></div>
       <p id="crew" aria-live="polite"></p>
-      <a class="btn" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
+      <a class="btn" data-link="discord" href="https://discord.gg/2many2bury"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
     </div>
   </div>
 </section>
@@ -138,7 +229,7 @@
       <div class="cta" id="after" hidden>
         <button class="btn bone" type="button" id="next">Next in line</button>
         <div id="wish" hidden>
-          <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
+          <a class="btn" data-link="discord" href="https://discord.gg/2many2bury" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
           <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
         </div>
       </div>
@@ -163,6 +254,7 @@
       <div class="turn"><button type="button" id="back" aria-label="Previous place">Back</button><button type="button" id="on" aria-label="Next place">Next place</button></div>
     </article>
   </div>
+<noscript><ul><li><b>Mercy County General.</b> Get the samples from intensive care, and stop the first patient.</li><li><b>Alder Point High School.</b> Find who is bitten before the lights go out.</li><li><b>Marrow Court.</b> Search three floors, then seal the building.</li><li><b>Maple Row.</b> A plane came down here. Search the houses before the fire does.</li><li><b>Harlan Bridge.</b> Hold the bridge until the last bus is across.</li><li><b>Exchange Station.</b> A train full of people never arrived. Walk the tunnel.</li><li><b>Channel 6.</b> Somebody is still on the air. Bring them down.</li></ul></noscript>
 </section>
 
 <section class="days" id="days">
@@ -187,7 +279,7 @@
 
 <section class="dead">
   <img src="img/goggles-2560.webp" srcset="img/goggles-1280.webp 1280w, img/goggles-2560.webp 2560w" sizes="(max-width: 900px) 178vw, 100vw" width="2560" height="1440" loading="lazy" alt="An officer with night vision goggles in a dark waiting room">
-  <div><h2>Dead means dead</h2><p>Officers you lose are gone for the run, and their gear goes with them. Wounds take days to heal. If you go down, you carry on as someone else on the team, until there’s nobody left.</p><a class="btn" data-link="discord"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a></div>
+  <div><h2>Dead means dead</h2><p>Officers you lose are gone for the run, and their gear goes with them. Wounds take days to heal. If you go down, you carry on as someone else on the team, until there’s nobody left.</p><a class="btn" data-link="discord" href="https://discord.gg/2many2bury"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a></div>
 </section>
 
 <section class="end">
@@ -197,10 +289,10 @@
     <p data-when="no-steam">Until then, everything happens on the Discord. Follow the work, say what you’d change and hear first when the Steam page opens.</p>
     <p data-when="steam" hidden>A wishlist tells you the day it’s out. On the Discord you can follow the work and say what you’d change.</p>
     <div class="cta">
-      <a class="btn" data-link="discord" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
-      <a class="btn dark" data-link="youtube" data-need="youtube" hidden><svg aria-hidden="true"><use href="#youtube"/></svg><span>Watch on YouTube</span></a>
+      <a class="btn" data-link="discord" href="https://discord.gg/2many2bury" data-when="no-steam"><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord to learn more</span></a>
+      <a class="btn dark" data-link="youtube" href="https://www.youtube.com/@TooManyToBury" data-need="youtube" hidden><svg aria-hidden="true"><use href="#youtube"/></svg><span>Watch on YouTube</span></a>
       <a class="btn" data-link="steam" data-when="steam" hidden><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam</span></a>
-      <a class="btn dark" data-link="discord" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
+      <a class="btn dark" data-link="discord" href="https://discord.gg/2many2bury" data-when="steam" hidden><svg aria-hidden="true"><use href="#discord"/></svg><span>Join the Discord</span></a>
     </div>
   </div>
 </section>
@@ -211,7 +303,8 @@
     <img src="img/deegler-studios-440.webp" width="440" height="85" loading="lazy" alt="Deegler Studios">
     <img src="img/logo_line-520.webp" width="520" height="160" loading="lazy" alt="Too Many To Bury">
   </div>
-  <p class="contact" data-need="email" hidden>Press, creators and anything else: <a data-link="email"></a></p>
+  <p class="contact" data-need="email" hidden>Press, creators and anything else: <a data-link="email" href="mailto:sean@toomanytobury.com">sean@toomanytobury.com</a></p>
+  <p>Too Many To Bury is an upcoming indie zombie game by Deegler Studios: a first-person, physics-based shooter for PC with single player and co-op for up to 4 players, coming to Steam.</p>
   <p>© 2026 Deegler Studios. All pictures and clips are from the game in development. <a href="credits.html">Credits and licences</a></p>
   <p>Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.</p>
 </footer>

@@ -3,6 +3,7 @@
 // "Coming to Steam" and the Discord is the main button. With an address,
 // the wishlist button comes back by itself.
 // Without an address, YouTube and the email stay hidden.
+// index.html has the addresses in it as well, for search engines that run no scripts.
 window.LINKS = {
   steam: "",   // e.g. https://store.steampowered.com/app/1234567/Too_Many_To_Bury/
   discord: "https://discord.gg/2many2bury",

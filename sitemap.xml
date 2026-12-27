@@ -1,2 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://toomanytobury.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url>
+<loc>https://toomanytobury.com/</loc>
+<lastmod>2026-12-27</lastmod>
+<video:video>
+<video:thumbnail_loc>https://toomanytobury.com/img/trailer.webp</video:thumbnail_loc>
+<video:title>Too Many To Bury | Trailer</video:title>
+<video:description>Trailer for Too Many To Bury, an upcoming first-person, physics-based zombie shooter for PC. A nurse hides a bite, and a SWAT team has to get everyone out. Pre-alpha build, in-engine footage. Contains blood and gore.</video:description>
+<video:content_loc>https://toomanytobury.com/video/trailer-1080.mp4</video:content_loc>
+<video:duration>101</video:duration>
+<video:publication_date>2026-12-27T04:25:05Z</video:publication_date>
+</video:video>
+</url>
+<url>
+<loc>https://toomanytobury.com/credits.html</loc>
+<lastmod>2026-12-27</lastmod>
+</url>
+</urlset>

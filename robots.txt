@@ -1,3 +1,18 @@
+# Everybody may read this site: search engines, and the assistants that answer questions.
 User-agent: *
 Allow: /
+
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Applebot
+Allow: /
+
 Sitemap: https://toomanytobury.com/sitemap.xml
