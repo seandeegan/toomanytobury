@@ -306,7 +306,7 @@ if (links.playtest) {
       if (!answer.ok || told.status !== "success") throw new Error(told.status);
       $("listed").hidden = false;
       mail.readOnly = send.hidden = true;
-      say("Almost done. Click the button in the email we just sent you, and you’re on the list.", true);
+      say("Almost done. Click the button in the email we just sent you, and you’re on the list. Can’t see it? Look in your spam folder and mark it as not spam.", true);
     } catch (e) {
       // The answer could not be read. The plain way always works, and ends on Kit's own page.
       if (e instanceof TypeError && navigator.onLine) return void form.submit();
